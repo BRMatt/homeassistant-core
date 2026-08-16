@@ -146,11 +146,17 @@
       "pm003_count": {
         "name": "PM0.3"
       },
+      "raw_humidity": {
+        "name": "Raw humidity"
+      },
       "raw_nitrogen": {
         "name": "Raw NOx"
       },
       "raw_pm02": {
         "name": "Raw PM2.5"
+      },
+      "raw_temperature": {
+        "name": "Raw temperature"
       },
       "raw_total_volatile_organic_component": {
         "name": "Raw VOC"
